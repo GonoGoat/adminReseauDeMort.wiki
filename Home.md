@@ -1,5 +1,2 @@
 Welcome to the adminReseauDeMort wiki!
-**#Cahier des charges**
-En tant que client, je souhaite une connexion à internet depuis l’usine et depuis les différents postes de travail. Je souhaite également que l’usine et certains postes de travail possèdent des téléphones connectés par une infrastructure IP. Pour finir, un réseau wifi supportant les laptops et les smartphones est nécessaire. **# 
-**# Traduction des besoins : **
-Le réseau sera séparé en 2 parties. La première, le réseau interne, ne sera accessible que par les employées grâce à un système d’identification et permettra l’accès à l’outil ERP Web. La deuxième, le réseau externe, sera accessible par les employées et par les utilisateurs. Ces derniers sont catégorisés en 2 groupes, l’un pour le public qui souhaite découvrir les différents produits, et l’autre pour les revendeurs. Il faut également préciser la présence de Firewall qui contrôle le trafic Web, y compris celui généré par les employées.
+https://docs.google.com/document/d/10bJehTnZuCI9mK76f6WDLOtdz7fBQYM2eUDsW4Yq7oY/edit?usp=sharing
