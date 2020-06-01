@@ -25,3 +25,4 @@ Des logs sont disponibles sur le VPS
 # Troubleshooting
 * `named-checkconf`
 * `named-checkzone wt1-9.ephec-ti.be /etc/bind/zones/db.woodytoys`
+* Logs : /~
