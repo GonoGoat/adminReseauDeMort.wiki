@@ -5,7 +5,8 @@ Retrouver sa configuration [ici](https://github.com/GonoGoat/adminReseauDeMort/t
 * `docker pull gonogoat/admin1-9:webi`
 * `docker run -dit --name=web gonogoat/admin1-9:webi`
 # Configuration
-Les différents fichiers de configuration sont disponibles avec le lien ci-dessus.
+Les différents fichiers de configuration sont disponibles avec le lien ci-dessus.<br>
+**Remarque :** Le container est configuré pour fonctionner avec un docker network 172.18.0.0/24 avec l'adresse IP 172.18.0.4
 Personnaliser le container :
 * `git clone https://github.com/GonoGoat/adminReseauDeMort`
 * `cd Web-interne`
