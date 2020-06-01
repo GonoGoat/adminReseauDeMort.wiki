@@ -26,3 +26,4 @@ Les options du résolveur ainsi que ses réseaux privés connus sont configurabl
 Des logs sont disponibles sur le VPS
 # Troubleshooting
 * `named-checkconf`
+* Logs : /~
