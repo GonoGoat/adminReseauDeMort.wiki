@@ -27,3 +27,4 @@ Des logs sont disponibles sur le VPS
 * `named-checkconf`
 * `named-checkzone wt1-9.ephec-ti.be /etc/bind/zones/db.woodytoys`
 * `named-checkzone 0.18.172.in-addr.arpa /etc/bind/zones/db.172.18.0`
+* Logs : /~
