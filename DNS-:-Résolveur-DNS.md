@@ -6,7 +6,7 @@ Retrouver sa configuration [ici](https://github.com/GonoGoat/adminReseauDeMort/t
 * `docker run -dit --name=res -h ns gonogoat/admin1-9:res`
 # Configuration
 Les différents fichiers de configuration sont disponibles avec le lien ci-dessus.
-Un commit ou un pull request sur le repository créera une nouvelle image.
+Un commit ou un pull request sur le repository créera une nouvelle image.<br>
 **Remarque :** Le réseau est configuré pour fonctionner avec un docker network 172.18.0.0/24 avec l'adresse IP 172.18.0.2 :
 * `git clone https://github.com/GonoGoat/adminReseauDeMort`
 * `cd Resolveur`
