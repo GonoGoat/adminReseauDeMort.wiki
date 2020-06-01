@@ -1,5 +1,5 @@
 # Introduction
-Voici la configuration de notre serveur web interne<br>
+Voici la configuration de notre serveur VoIP<br>
 Retrouver sa configuration [ici](lien)
 # Manuel d'installation
 <p>L'installation d'asterisk nécessite quelques étapes:</p></br>
