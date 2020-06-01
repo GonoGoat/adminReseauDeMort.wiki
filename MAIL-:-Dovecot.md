@@ -12,6 +12,8 @@ Retrouver sa configuration [ici](lien)
 
 # Maintenance
 
+<p>Les mails se trouvent dans /home/nom de l'utilisateur/Maildir</p>
+
 # Validation/Monitoring
 
 # Troubleshooting
