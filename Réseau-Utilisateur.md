@@ -4,7 +4,7 @@ Retrouver sa configuration [ici](https://github.com/GonoGoat/adminReseauDeMort/t
 # Manuel d'installation
 Le réseau utilisateur ne se créée que via Docker-compose. Veuillez lire [l'article](https://github.com/GonoGoat/adminReseauDeMort/wiki/D%C3%A9ploiement-avec-Docker-Compose) à ce sujet.
 # Configuration
-Le Dockerfile est le seul élément pouvant être modifié.
+Le Dockerfile est le seul élément pouvant être modifié.<br>
 **A effectuer pour chaque user :** <br>
 * `docker exec -it <nomContainer> bash`
 * `cat /home/resolv.conf > /etc/resolv.conf`
