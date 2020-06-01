@@ -9,7 +9,7 @@ Les différents fichiers de configuration sont disponibles avec le lien ci-dessu
 Un commit ou un pull request sur le repository créera une nouvelle image.<br>
 Personnaliser le container :
 * `git clone https://github.com/GonoGoat/adminReseauDeMort`
-* `cd SOA-externne`
+* `cd SOA-externe`
 * Effectuez vos modification sur les fichiers existants
 * `docker build -t <nom> .`
 * `docker run -dit -p 53:53/udp -p 53:53/tcp --name=soa -h ns <nom>`
