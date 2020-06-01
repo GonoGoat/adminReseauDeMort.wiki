@@ -1,6 +1,6 @@
 # Introduction
-Voici la configuration de notre serveur web interne<br>
-Retrouver sa configuration [ici](lien)
+Voici la configuration de notre serveur mail (lié à Postfix)<br>
+Retrouver sa configuration [ici](https://github.com/GonoGoat/adminReseauDeMort/tree/master/mail)
 
 # Manuel d'installation
 
