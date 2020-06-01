@@ -14,13 +14,15 @@ Retrouver sa configuration [ici](lien)
 - make install-logrotate</p><p>
 -ensuite il faut aller remplacer extensions-sip-voicemail.conf par les fichiers correspondants </p><p>
 -lancer asterisk et fail2ban</p>
+
 # Configuration
 <p>créer un utilisateur dans sip.conf et l'envoyer vers le contexte correspondant, et ensuite créer le dialplan de se contexte dans extensions.conf (et ajouter son voicemail dans voicemail.conf si besoin).</p>
+
 # Maintenance
 
 # Validation/Monitoring
 
 # Troubleshooting
-<p>- commande utile au troubleshooting: asterisk -rvvv
-- sip show peers(module load chan_sip.so) , console dial <numero>@<extension> , sip set debug on
+<p>- commande utile au troubleshooting: asterisk -rvvv</p><p>
+- sip show peers(module load chan_sip.so) , console dial <numero>@<extension> , sip set debug on</p><p>
 -sinon aller voir dans /var/log/asterisk/messages </p>
