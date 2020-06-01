@@ -8,7 +8,7 @@ Retrouver sa configuration [ici](https://github.com/GonoGoat/adminReseauDeMort/t
 - ./install_prereq install</p><p>
 - cd  ../..</p><p>
 - ./configure</p><p>
-- maake && make install</p><p>
+- make && make install</p><p>
 - make samples </p><p>
 - make config</p><p>
 - make install-logrotate</p><p>
