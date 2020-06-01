@@ -23,10 +23,10 @@ Réalisé à partir d'un container Docker vierge, Postfix et Dovecot.
 * [MTA (Postfix)](blabla)
 * [MDA (Dovecot)](blabla)
 ## VoIP
-Réalisé à partir d'un container Docker Ubuntu vierge et d'Asterisk
+Réalisé à partir d'un container Docker Ubuntu vierge et d'Asterisk<br>
 [Lien vers la page correspondante](blabla)
 ## Réseau utilisateur
-Réalisé à partir de containers Docker Ubuntu vierges
+Réalisé à partir de containers Docker Ubuntu vierges<br>
 [Lien vers la page correspondante](blabla)
 # Délivrables
 ## Rapports
