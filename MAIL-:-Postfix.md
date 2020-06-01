@@ -8,7 +8,7 @@ Retrouver sa configuration [ici](lien)
 # Configuration
 <p>la configuration de postfix se situe dans /etc/postfix/main.cf et master.cf</p>
 <p>
-les alias se trouvent dans le fichier /etc/aliases ainsi que dans /etc/postfix/alias,
+les alias se trouvent dans le fichier /etc/aliases ainsi que dans /etc/postfix/alias,</p><p>
 la secrétaire est joignable via contact@wt1-9.ephec-ti.be
 et la production est joignable via b2b@wt1-9.ephec-ti.be
 </p>
