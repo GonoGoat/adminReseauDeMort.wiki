@@ -18,5 +18,5 @@ Retrouver sa configuration [ici](lien)
 
 # Troubleshooting
 
-<p>Les logs se troubent dans /var/log/dovecot.log </p>
+<p>Les logs se trouvent dans /var/log/dovecot.log </p>
 
