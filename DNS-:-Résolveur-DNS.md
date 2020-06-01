@@ -20,8 +20,9 @@ Les options du résolveur ainsi que ses réseaux privés connus sont configurabl
 * Relancer le service : `service bind9 reload/restart` OU `service named reload/restart`<br>
 * Sortir du container : `exit`
 * Vérifier que le container tourne avec les bons ports : `docker container ls` (si pas : `docker start <nomContainer>`)
-* Vérifier la résolution DNS : `dig google.com @<ipContainer>`
-* Vérifier la résolution DNS de la zone interne : `dig intranet.wt1-9.ephec-ti.be @<ip^Container>`
+* Vérifier la résolution DNS : `dig <nomDomaine> @<ipContainer>`
+* [Vérifier le bon fonctionnement sur SOA interne](https://github.com/GonoGoat/adminReseauDeMort/wiki/DNS-:-SOA-Interne)
+* Tester la résolution de noms des services de la zone interne avec la commande 
 Des logs sont disponibles sur le VPS
 # Troubleshooting
 * `named-checkconf`
