@@ -1,6 +1,6 @@
 # Introduction
-Voici la configuration de notre serveur web interne<br>
-Retrouver sa configuration [ici](lien)
+Voici la configuration de notre serveur mail (lié à Dovecot)<br>
+Retrouver sa configuration [ici](https://github.com/GonoGoat/adminReseauDeMort/tree/master/mail)
 
 # Manuel d'installation
 <p>il faut juste build et run le Dockerfile en ouvrant les ports 25,110 et 143 , démarrer les services et ajouter les utilisateurs.</p>
