@@ -34,6 +34,6 @@ Réalisé à partir de containers Docker Ubuntu vierges<br>
 * [Rapport Mission 2](https://github.com/GonoGoat/adminReseauDeMort/blob/master/Documents/sys%20admin%20(1).pdf)
 * [Rapport Mission 3](https://github.com/GonoGoat/adminReseauDeMort/blob/master/Documents/sys%20admin%20(2).pdf)
 ## Schémas
-* [Schéma topologique final](blabla)
-* [Schéma Woodytoys final](blabla)
+* [Schéma topologique final](https://github.com/GonoGoat/adminReseauDeMort/blob/master/Documents/SchemaTopo.pdf)
+* [Schéma Woodytoys final](https://github.com/GonoGoat/adminReseauDeMort/blob/master/Documents/Woodytoys.pdf)
 
