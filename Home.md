@@ -29,4 +29,11 @@ Réalisé à partir d'un container Docker Ubuntu vierge et d'Asterisk
 Réalisé à partir de containers Docker Ubuntu vierges
 [Lien vers la page correspondante](blabla)
 # Délivrables
+## Rapports
+* [Rapport Mission 1](https://github.com/GonoGoat/adminReseauDeMort/blob/master/Documents/sys%20admin.pdf)
+* [Rapport Mission 2](https://github.com/GonoGoat/adminReseauDeMort/blob/master/Documents/sys%20admin%20(1).pdf)
+* [Rapport Mission 3](https://github.com/GonoGoat/adminReseauDeMort/blob/master/Documents/sys%20admin%20(2).pdf)
+## Schémas
+* [Schéma topologique final](blabla)
+* [Schéma Woodytoys final](blabla)
 
