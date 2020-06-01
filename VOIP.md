@@ -20,7 +20,11 @@ Retrouver sa configuration [ici](lien)
 
 # Maintenance
 
+<p></p>
+
 # Validation/Monitoring
+
+<p></p>
 
 # Troubleshooting
 <p>- commandes utiles au troubleshooting:</p><p>- asterisk -rvvv :</p><p>
