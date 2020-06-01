@@ -23,6 +23,6 @@ Retrouver sa configuration [ici](lien)
 # Validation/Monitoring
 
 # Troubleshooting
-<p>- commande utile au troubleshooting: asterisk -rvvv</p><p>
-- sip show peers(module load chan_sip.so) , console dial <numero>@<extension> , sip set debug on</p><p>
+<p>- commandes utiles au troubleshooting:</p><p>- asterisk -rvvv :</p><p>
+- sip show peers(module load chan_sip.so) , console dial numero@extension , sip set debug on</p><p>
 -sinon aller voir dans /var/log/asterisk/messages </p>
