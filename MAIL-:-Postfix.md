@@ -1,12 +1,17 @@
 # Introduction
 Voici la configuration de notre serveur web interne<br>
 Retrouver sa configuration [ici](lien)
+
 # Manuel d'installation
 <p>il faut juste build et run le Dockerfile en ouvrant les ports 25,110 et 143 , démarrer les services et ajouter les utilisateurs.</p>
+
 # Configuration
 <p>la configuration de postfix se situe dans /etc/postfix/main.cf et master.cf</p>
+
 # Maintenance
+
 <p>Les mails se trouvent dans /home/nom de l'utilisateur/Maildir</p>
+
 # Validation/Monitoring
 
 # Troubleshooting
