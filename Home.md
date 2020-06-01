@@ -1,4 +1,31 @@
-Welcome to the adminReseauDeMort wiki!
-https://docs.google.com/document/d/10bJehTnZuCI9mK76f6WDLOtdz7fBQYM2eUDsW4Yq7oY/edit?usp=sharing
+# Introduction
+Bienvenue sur le wiki Github du groupe 9 des 2TL1 de l'EPHEC LLN 2019-2020 !<br>
+Vous trouverez ci-dessous les différents service mises en place avec les liens vers les sections particulières de chacun.<br>
+Vous pouvez consulter nos images Docker disponibles sur le DockerHub à [cette address](https://hub.docker.com/r/gonogoat/admin1-9)<br>
+Vous trouverez également ici les liens vers les différents délivrables demandés tout au long du projet.
 
-repo dockerHub : https://hub.docker.com/repository/docker/dockermaispaslouvrier/repo_admin_sys
+# Services
+## Web
+Réalisé à partir d'un container Docker Ubuntu vierge et d'Apache
+### Web Interne
+[Lien vers la page correspondante](blabla)
+### Web externe
+[Lien vers la page correspondante](blabla)
+##DNS
+Réalisé à partir d'un container Docker Ubuntu vierge et de Bind9
+### Zone interne
+* [Résolveur DNS](blabla)
+* [SOA interne](blabla)
+### Zone externe
+[SOA externe](blabla)
+## Mail
+Réalisé à partir d'un container Docker vierge, Postfix et Dovecot.
+* [MTA (Postfix)](blabla)
+* [MDA (Dovecot)](blabla)
+## VoIP
+Réalisé à partir d'un container Docker Ubuntu vierge et d'Asterisk
+[Lien vers la page correspondante](blabla)
+## Réseau utilisateur
+Réalisé à partir de containers Docker Ubuntu vierges
+[Lien vers la page correspondante](blabla)
+
