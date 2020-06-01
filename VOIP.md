@@ -3,7 +3,7 @@ Voici la configuration de notre serveur web interne<br>
 Retrouver sa configuration [ici](lien)
 # Manuel d'installation
 <p>L'installation d'asterisk nécessite quelques étapes:</p></br>
-<p>-premièrement il faut build l'image docker et la run en ouvrant les ports 25, 110 et 143</p><p>
+<p>-premièrement il faut build l'image docker et la run en ouvrant les ports nécessaires</p><p>
 -ensuite il faut se rendre dans le dossier /contrib/scripts se trouvant dans asterisk.17.4 lors du dockerfile</p><p>
 - ./install_prereq install</p><p>
 - cd  ../..</p><p>
