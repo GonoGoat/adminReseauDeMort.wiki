@@ -6,3 +6,4 @@ Ce projet nous aura apporté de nouvelles expériences utiles pour nos futurs pr
 
 
 ## Gauthier
+J'ai essayé de faire tout mon possible pour faire tourner ce projet. Malheureusement, de nombreuses circonstances ont nuit à mes efforts. J'attendais plus de ce projet et je repars quand me^me avec un sentiment d'insatisfaction, surement à cause de l'inégalité du rapport investissement-résultat. Je suis fier de ce que j'ai produit (Web,DNs,rapport,Wiki), mais légèrement déçu du résultat final.
