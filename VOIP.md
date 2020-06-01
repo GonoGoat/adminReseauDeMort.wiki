@@ -1,6 +1,6 @@
 # Introduction
 Voici la configuration de notre serveur VoIP<br>
-Retrouver sa configuration [ici](lien)
+Retrouver sa configuration [ici](https://github.com/GonoGoat/adminReseauDeMort/tree/master/asterisk)
 # Manuel d'installation
 <p>L'installation d'asterisk nécessite quelques étapes:</p></br>
 <p>-premièrement il faut build l'image docker et la run en ouvrant les ports nécessaires</p><p>
