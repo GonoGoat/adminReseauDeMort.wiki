@@ -2,11 +2,25 @@
 Voici la configuration de notre serveur web interne<br>
 Retrouver sa configuration [ici](lien)
 # Manuel d'installation
-
+<p>L'installation d'asterisk nécessite quelques étapes:</p></br>
+<p>-premièrement il faut build l'image docker et la run en ouvrant les ports 25, 110 et 143
+-ensuite il faut se rendre dans le dossier /contrib/scripts se trouvant dans asterisk.17.4 lors du dockerfile
+- ./install_prereq install
+- cd  ../..
+- ./configure
+- maake && make install
+- make samples 
+- make config
+- make install-logrotate
+-ensuite il faut aller remplacer extensions-sip-voicemail.conf par les fichiers correspondants 
+-lancer asterisk et fail2ban</p>
 # Configuration
-
+créer un utilisateur dans sip.conf et l'envoyer vers le contexte correspondant, et ensuite créer le dialplan de se contexte dans extensions.conf (et ajouter son voicemail dans voicemail.conf si besoin).
 # Maintenance
 
 # Validation/Monitoring
 
 # Troubleshooting
+<p>- commande utile au troubleshooting: asterisk -rvvv
+- sip show peers(module load chan_sip.so) , console dial <numero>@<extension> , sip set debug on
+-sinon aller voir dans /var/log/asterisk/messages </p>
