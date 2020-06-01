@@ -7,6 +7,7 @@ Retrouver sa configuration [ici](https://github.com/GonoGoat/adminReseauDeMort/t
 # Configuration
 Les différents fichiers de configuration sont disponibles avec le lien ci-dessus.
 Un commit ou un pull request sur le repository créera une nouvelle image.<br>
+**Remarque :** Le container est configuré pour fonctionner avec un docker network 172.18.0.0/24 avec l'adresse IP 172.18.0.3<br>
 Personnaliser le container :
 * `git clone https://github.com/GonoGoat/adminReseauDeMort`
 * `cd SOA-interne`
